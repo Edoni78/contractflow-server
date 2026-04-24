@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\bin\Debug\net8.0\ContractFlow.Application.deps.json
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\bin\Debug\net8.0\ContractFlow.Application.dll
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\bin\Debug\net8.0\ContractFlow.Application.pdb
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\bin\Debug\net8.0\ContractFlow.Domain.dll
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\bin\Debug\net8.0\ContractFlow.Domain.pdb
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\ContractFlow.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\ContractFlow.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\ContractFlow.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\ContractFlow.Application.AssemblyInfo.cs
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\ContractFlow.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\Contract.7E97307E.Up2Date
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\ContractFlow.Application.dll
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\refint\ContractFlow.Application.dll
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\ContractFlow.Application.pdb
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Application\obj\Debug\net8.0\ref\ContractFlow.Application.dll

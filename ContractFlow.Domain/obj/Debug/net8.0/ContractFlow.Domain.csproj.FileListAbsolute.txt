@@ -1,0 +1,11 @@
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\bin\Debug\net8.0\ContractFlow.Domain.deps.json
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\bin\Debug\net8.0\ContractFlow.Domain.dll
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\bin\Debug\net8.0\ContractFlow.Domain.pdb
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\obj\Debug\net8.0\ContractFlow.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\obj\Debug\net8.0\ContractFlow.Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\obj\Debug\net8.0\ContractFlow.Domain.AssemblyInfo.cs
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\obj\Debug\net8.0\ContractFlow.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\obj\Debug\net8.0\ContractFlow.Domain.dll
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\obj\Debug\net8.0\refint\ContractFlow.Domain.dll
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\obj\Debug\net8.0\ContractFlow.Domain.pdb
+C:\Users\Admin\Desktop\ContractFlow\contractflow\ContractFlow.Domain\obj\Debug\net8.0\ref\ContractFlow.Domain.dll
